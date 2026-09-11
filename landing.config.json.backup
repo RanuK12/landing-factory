@@ -1,0 +1,71 @@
+{
+  "businessName": "CarbonLoop AI",
+  "tagline": "Calculá, reducí y compensá tu huella de carbono en minutos. La plataforma de sostenibilidad para PYMEs.",
+  "nicho": {
+    "id": "ecopulse-air",
+    "name": "Carbon Footprint",
+    "description": "Plataforma de huella de carbono para PYMEs: medí emisiones, recibí recomendaciones y compensá con proyectos verificados.",
+    "price": 197,
+    "icon": "🌱",
+    "features": [
+      "Cálculo automático de huella de carbono",
+      "Recomendaciones personalizadas con IA",
+      "Compensación con proyectos verificados",
+      "Dashboard de métricas en tiempo real",
+      "Reportes descargables para auditorías",
+      "Sello de sostenibilidad verificable"
+    ],
+    "colorScheme": "professional"
+  },
+  "features": [
+    "Cálculo automático de huella de carbono en 3 pasos",
+    "Recomendaciones de reducción con IA generativa",
+    "Compensación con proyectos verificados (VCS, Gold Standard)",
+    "Dashboard de métricas y tendencias en tiempo real",
+    "Reportes descargables listos para auditorías ISO 14064",
+    "Sello de sostenibilidad verificable para tu web"
+  ],
+  "pricingExtras": [
+    "Cálculo ilimitado de emisiones",
+    "Recomendaciones de IA personalizadas",
+    "Dashboard con métricas en tiempo real",
+    "Reportes exportables (PDF, CSV)",
+    "Sello de sostenibilidad verificable",
+    "Integración con API",
+    "Soporte prioritario 24/7",
+    "30 días de prueba gratis"
+  ],
+  "faqs": [
+    {
+      "q": "¿Cómo calcula CarbonLoop mi huella de carbono?",
+      "a": "Nuestra IA analiza tus datos operativos (energía, transporte, residuos, compras) usando metodologías GHG Protocol y factores de emisión actualizados."
+    },
+    {
+      "q": "¿Qué tan precisos son los cálculos?",
+      "a": "Usamos factores de emisión verificados por DEFRA, EPA y IPCC. La precisión depende de la calidad de tus datos, pero nuestro modelo compensa estimaciones con machine learning."
+    },
+    {
+      "q": "¿Cómo funciona la compensación de carbono?",
+      "a": "Te conectamos con proyectos certificados (VCS, Gold Standard) de reforestación, energías renovables y captura de metano. Elegís el proyecto y nosotros gestionamos la compra de créditos."
+    },
+    {
+      "q": "¿Mis datos están seguros?",
+      "a": "Sí, usamos encriptación AES-256, servidores en Europa (GDPR compliant) y nunca compartimos tus datos sin permiso explícito."
+    },
+    {
+      "q": "¿Puedo integrar CarbonLoop con mis sistemas actuales?",
+      "a": "Sí, ofrecemos API REST y conectores para ERPs como SAP, Oracle y Microsoft Dynamics."
+    },
+    {
+      "q": "¿Qué incluye el precio?",
+      "a": "Incluye cálculo ilimitado, dashboard completo, reportes exportables, sello de sostenibilidad, integración API y soporte prioritario. 30 días de prueba gratis."
+    }
+  ],
+  "contact": {
+    "email": "emilio@ranuk.dev",
+    "phone": "+393445721753",
+    "whatsApp": "+393445721753"
+  },
+  "primaryColor": "#22c55e",
+  "accentColor": "#10b981"
+}
