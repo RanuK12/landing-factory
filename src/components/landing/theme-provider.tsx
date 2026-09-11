@@ -106,11 +106,20 @@ export function ThemeProvider({
     return customConfig?.contact?.whatsApp || "+393445721753";
   };
 
+  // Override colors with customConfig if provided
+  const finalColors = { ...colors };
+  if (customConfig?.primaryColor) {
+    finalColors.primary = customConfig.primaryColor;
+  }
+  if (customConfig?.accentColor) {
+    finalColors.accent = customConfig.accentColor;
+  }
+
   return (
     <ThemeCtx.Provider
       value={{
         nicho,
-        colors,
+        colors: finalColors,
         businessName,
         tagline,
         customConfig,
