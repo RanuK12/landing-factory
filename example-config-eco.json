@@ -1,0 +1,73 @@
+{
+  "businessName": "EcoPulse-Air",
+  "tagline": "Monitorea la calidad del aire en tiempo real con inteligencia ambiental.",
+  "nicho": {
+    "id": "air-quality",
+    "name": "Monitoreo de Calidad del Aire",
+    "description": "Plataforma de monitoreo ambiental con datos en tiempo real de calidad del aire y condiciones meteorológicas.",
+    "price": 49,
+    "icon": "🌬️",
+    "features": [
+      "Monitoreo en tiempo real de calidad del aire",
+      "Alertas personalizables por contaminantes",
+      "Historial de datos y tendencias",
+      "API para integración con aplicaciones",
+      "Mapa interactivo de calidad del aire",
+      "Reportes mensuales y anuales"
+    ],
+    "colorScheme": "eco"
+  },
+  "features": [
+    "Datos de calidad del aire en tiempo real",
+    "Monitoreo de PM2.5, PM10, NO2, O3, SO2",
+    "Alertas por umbrales de contaminación",
+    "Historial de datos con filtrado por fecha",
+    "Visualización de tendencias y patrones",
+    "Exportación de datos en múltiples formatos",
+    "Integración con sistemas de IoT",
+    "API REST para desarrolladores"
+  ],
+  "pricingExtras": [
+    "Monitoreo de 100+ ubicaciones",
+    "Alertas por SMS y email",
+    "Reportes avanzados de calidad del aire",
+    "Integración con sistemas HVAC",
+    "API completa con documentación",
+    "Soporte técnico prioritario",
+    "Datos históricos de 10 años",
+    "White labeling para empresas"
+  ],
+  "faqs": [
+    {
+      "q": "¿Qué contaminantes monitorean?",
+      "a": "Monitoreamos PM2.5, PM10, NO2, O3, SO2, CO y otros contaminantes principales según la OMS y EPA."
+    },
+    {
+      "q": "¿Con qué frecuencia se actualizan los datos?",
+      "a": "Los datos se actualizan cada 5 minutos con información de estaciones oficiales y sensores IoT certificados."
+    },
+    {
+      "q": "¿Puedo integrar los datos en mi aplicación?",
+      "a": "Sí, ofrecemos una API REST completa con documentación, SDKs para múltiples lenguajes y ejemplos de integración."
+    },
+    {
+      "q": "¿Mis datos están seguros?",
+      "a": "Sí, usamos encriptación AES-256, servidores en la UE, y cumplimos con GDPR. Tus datos nunca se venden a terceros."
+    },
+    {
+      "q": "¿Cómo configuro alertas personalizadas?",
+      "a": "Puedes configurar alertas por contaminante, umbral de calidad, ubicación y método de notificación (email, SMS, webhook)."
+    },
+    {
+      "q": "¿Qué incluye el precio?",
+      "a": "Incluye monitoreo básico, alertas por email, reportes mensuales, API básica y soporte técnico por email. Versiones premium con más features."
+    }
+  ],
+  "contact": {
+    "email": "emilio@ranuk.dev",
+    "phone": "+393445721753",
+    "whatsApp": "+393445721753"
+  },
+  "primaryColor": "#10b981",
+  "accentColor": "#059669"
+}

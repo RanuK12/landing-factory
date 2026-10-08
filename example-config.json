@@ -1,0 +1,73 @@
+{
+  "businessName": "Bot-Copy-Trading-Ranuk",
+  "tagline": "Automatiza tus estrategias de trading con IA. Copia operaciones de traders expertos en tiempo real.",
+  "nicho": {
+    "id": "crypto-trading",
+    "name": "Crypto Trading Bot",
+    "description": "Bot de trading automatizado con IA para criptomonedas. Copia operaciones de traders verificados.",
+    "price": 97,
+    "icon": "🤖",
+    "features": [
+      "Copia operaciones de traders verificados",
+      "Análisis técnico con IA predictiva",
+      "Gestión de riesgo automatizada",
+      "Soporte para 20+ exchanges",
+      "Backtesting histórico",
+      "Alertas en tiempo real"
+    ],
+    "colorScheme": "tech"
+  },
+  "features": [
+    "Copia inteligente de operaciones de traders",
+    "Análisis técnico con machine learning",
+    "Gestión de riesgo automatizada",
+    "Soporte para Binance, Coinbase, Kraken y más",
+    "Backtesting con datos históricos",
+    "Alertas personalizables en tiempo real",
+    "Dashboard con métricas de rendimiento",
+    "Soporte 24/7 vía chat"
+  ],
+  "pricingExtras": [
+    "Copia ilimitada de traders",
+    "Análisis técnico avanzado",
+    "Backtesting con datos históricos",
+    "Alertas personalizables",
+    "Dashboard con métricas en tiempo real",
+    "Soporte 24/7 vía chat",
+    "API para integración",
+    "30 días de prueba gratis"
+  ],
+  "faqs": [
+    {
+      "q": "¿Cómo funciona la copia de traders?",
+      "a": "Nuestra IA analiza el rendimiento histórico de traders verificados y copia automáticamente sus operaciones manteniendo proporciones de riesgo."
+    },
+    {
+      "q": "¿Qué exchanges soportan?",
+      "a": "Soportamos Binance, Coinbase, Kraken, KuCoin, Huobi y 20+ exchanges principales. La lista completa está en nuestra documentación."
+    },
+    {
+      "q": "¿Cómo gestionan el riesgo?",
+      "a": "Implementamos stop-loss dinámicos, diversificación automática y límites de riesgo por operación para proteger tu capital."
+    },
+    {
+      "q": "¿Mis datos están seguros?",
+      "a": "Sí, usamos encriptación de nivel bancario, API keys de solo lectura y no tenemos acceso a tus fondos. Tus datos nunca se comparten."
+    },
+    {
+      "q": "¿Puedo personalizar la estrategia?",
+      "a": "Sí, puedes ajustar parámetros como riesgo máximo, traders a copiar, horarios de operación y más. También puedes crear estrategias personalizadas."
+    },
+    {
+      "q": "¿Qué incluye el precio?",
+      "a": "Incluye copia ilimitada de traders, análisis técnico avanzado, backtesting, alertas, dashboard, soporte 24/7 y API. 30 días de prueba gratis."
+    }
+  ],
+  "contact": {
+    "email": "emilio@ranuk.dev",
+    "phone": "+393445721753",
+    "whatsApp": "+393445721753"
+  },
+  "primaryColor": "#3b82f6",
+  "accentColor": "#1d4ed8"
+}
